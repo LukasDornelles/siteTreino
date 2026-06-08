@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treinos</title>
+    <style>
+      /*:root {
+        background-color: rgb(194, 193, 193);
+      }
+      /*,*::before, *::after{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }*/
+      .navbar-container {
+        position: sticky;
+        top: 0;
+
+        background-color: gray;
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 2px solid;
+        padding: 1.2rem 5%;
+        align-items: center;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: dashed;
+      }
+
+      .logo {
+        font-family:
+          "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+        font-weight: 900;
+      }
+
+      .logo-first {
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        color: blue;
+      }
+
+      .nav-links {
+        display: flex;
+        color: rgb(30, 78, 133);
+        gap: 2rem;
+        font-size: 1rem;
+        font-weight: 600;
+        
+      }
+
+      /*muda a cor quand passa o mouse*/
+      .nav-links :hover{
+        color: rgba(0, 0, 0, 0.884);
+      }
+
+      
+
+      .logoCima{
+        display: inline-block;
+        padding: 0.4rem 1rem;
+        background-color:hsla(78, 76%, 56%, 0.61);
+        border-radius: 150px;
+        font-size: 1rem;
+        font-weight: 550;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        border: 1px solid;
+        border-color: rgba(179, 255, 0, 0.3);
+      }
+
+      .section-banner{
+        position: inherit;
+        padding: 6rem 5% 5rem 5%;
+      }
+
+      .bg-treinos{
+        background: radial-gradient(circle at 50% 120%, hsla(78, 100%, 50%, 0.12) 0%, transparent 60%), #121215c0;
+      }
+
+      .banner-conteudo{
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .banner-conteudo h1{
+        font-size: 3rem;
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+        
+      }
+
+      .banner-conteudo p{
+        font-size: 1.2rem;
+      }
+
+      .section-container{
+        padding: 6rem 8%;
+        max-width: 1400px;
+        position: inherit;
+        margin: auto;
+        
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background-color: rgb(65, 65, 66);
+        padding: 10px;
+      }
+
+    
+
+      .card{
+        background-color: gray;
+        border: 1px solid;
+        border-radius: 10px;
+        padding: 2.5rem;
+      }
+      
+      .treino-header{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 1.5rem;
+        border-bottom: 1.5rem;
+        padding: 1rem;
+      }
+  
+
+
+    </style>
+  </head>
+  <body>
+    <header class="navbar-container">
+      <div class="logo"><span class="logo-first">Atleta</span>Hibrido</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="treinos.html" class="active">Treinos</a>
+        <a href="corrida.html">Corrida</a>
+        <a href="Nutricao.html">Nutrição</a>
+        <a href="contato.html">Quem somos/contato</a>
+      </nav>
+    </header>
+    <main>
+      <!--iniciodobanner-->
+      <section class="section-banner bg-treinos">
+        <div class="banner-conteudo">
+          <span class="logoCima">Na academia</span>
+          <h1>Metodologias de treinos</h1>
+          <p>
+            Esta página é o coração do nosso método. Dividimos os estímulos para
+            que você saiba exatamente o que fazer na academia para blindar seu
+            corpo e construir uma base de força inabalável.
+          </p>
+        </div>
+      </section>
+
+      <!-- grid metodologiaTreino-->
+      <section  class="section-container">
+        <div class="grid-container">
+          <!--treino1-->
+          <div class="card treino">
+            <div class="treino-header">
+              <span class="icon">🔥</span>
+              <h2>Treino para emagrecimento (definição)</h2>
+            </div>
+            <div class="conteudo-do-treino">
+              <p>
+                <strong>Objetivo:</strong>Alta queima calórica + manutenção da
+                massa muscular
+              </p>
+              <p>
+                Foco na densidade de treino, com descansos controlados e
+                exercícios compostos para manter a taxa metabólica elevada por
+                horas após a sessão.
+              </p>
+            </div>
+            <div class="lista-colunas">
+              <h4>🏋️ Musculação 3x na semana</h4>
+              <ul>
+                <li>Agachamento Livre</li>
+                <li>Supino Reto e Remada</li>
+                <li>Desenvolvimento e Afundo</li>
+                <li>Levantamento Terra</li>
+              </ul>
+              <p>
+                <i>Preserva massa magra e eleva o gasto metabólico basal.</i>
+              </p>
+            </div>
+            <div>
+              <h4>Corrida 3x na semana</h4>
+              <ul>
+                <li>Treino HIT na esteira</li>
+                <li>Tiros curstos 1 min</li>
+                <li>Corrida leve</li>
+              </ul>
+              <p>
+                <i>Otimza a queima de gordura e a capacidade cardiovascular.</i>
+              </p>
+              <div>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Nihil ea soluta aperiam doloribus nam ipsa repellendus
+                  sapiente nisi possimus, distinctio, accusantium doloremque
+                  maiores illum explicabo obcaecati optio voluptatum inventore?
+                  Quidem. Lorem ipsum dolor sit amet consectetur adipisicing
+                  elit. Atque amet officiis ipsam nostrum voluptatem possimus?
+                  Fuga expedita necessitatibus ea eveniet quasi et culpa
+                  consequatur, laboriosam sapiente, hic ipsa corrupti
+                  architecto!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-container">
+      <div class="topo">
+        <div class="info">
+          <a href="index.html">Home</a>
+          <a href="corrida.html">Corrida</a>
+          <a href="Nutricao.html">Nutrição</a>
+          <a href="contato.html">Quem somos/contato</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
